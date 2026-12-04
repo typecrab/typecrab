@@ -20,7 +20,7 @@
         "name": "The Last Wilderness",
         "description": "2D survival game",
         "language": ["svelte", "typescript"],
-        "link": "https://thelastwilderness.vercel.app",
+        "link": "https://the-lastwilder-ness.vercel.app",
         "license": "All Rights Reserved"
     },
     {
