@@ -16,11 +16,11 @@
         "source": "https://github.com/typecrab/leaperstuff"
     },
     {
-        "imagepath": "/assets/aimstrike.png",
-        "name": "AimStrike",
-        "description": "First person FPS shooter game",
-        "language": ["html", "css", "javascript"],
-        "link": "https://aimstrike.vercel.app",
+        "imagepath": "/assets/tlw.png",
+        "name": "The Last Wilderness",
+        "description": "2D survival game",
+        "language": ["svelte", "typescript"],
+        "link": "https://thelastwilderness.vercel.app",
         "license": "All Rights Reserved"
     },
     {
