@@ -1,9 +1,9 @@
 {
-    "name": "ivaansridev",
+    "name": "typecrab",
     "private": true,
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/ivaansridev/ivaansridev.git"
+        "url": "git+https://github.com/typecrab/typecrab.git"
     },
     "version": "0.1.2",
     "type": "module",

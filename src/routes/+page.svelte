@@ -13,7 +13,7 @@
     } from 'simple-icons';
     import { scale, fade } from 'svelte/transition';
     import projectData from '$lib/data.json';
-    import myface from '$lib/assets/myface.jpg';
+    import myface from '$lib/assets/myface.png';
     /* `?url` is required, not stylistic: these SVGs contain raw parentheses and
 	   spaces (e.g. `translate(-140, -7559)`), which are illegal inside an
 	   unquoted CSS `url()`. Letting Vite inline them as data URIs produces an
@@ -28,12 +28,12 @@
     const socials = [
         {
             label: 'Bluesky',
-            href: 'https://bsky.app/profile/ivaansridev.bsky.social',
+            href: 'https://bsky.app/profile/typecrab.bsky.social',
             icon: blueskyIcon
         },
-        { label: 'GitHub', href: 'https://github.com/ivaansridev', icon: githubIcon },
+        { label: 'GitHub', href: 'https://github.com/typecrab', icon: githubIcon },
         { label: 'Email', href: 'mailto:ivaansridev.mail+dev@gmail.com', icon: mailIcon },
-        { label: 'Telegram', href: 'https://t.me/ivaansridev', icon: telegramIcon },
+        { label: 'Telegram', href: 'https://t.me/typecrab', icon: telegramIcon },
         { label: 'Discord', href: 'https://discord.gg/ydENcAu33s', icon: discordIcon }
     ] as const;
 
@@ -299,7 +299,7 @@
 
         <div class="more-row">
             <vn.A
-                href="https://github.com/ivaansridev?tab=repositories"
+                href="https://github.com/typecrab?tab=repositories"
                 variant="btn-outlined"
                 target="_blank"
                 aria-label="More projects on GitHub"
@@ -396,7 +396,7 @@
 
     <div class="footer-copyright">
         <p>
-            Copyright © 2026 <vn.A href="https://github.com/ivaansridev" variant="link"
+            Copyright © 2026 <vn.A href="https://github.com/typecrab" variant="link"
                 >Ivaan Srivastava</vn.A
             >. All rights reserved.
         </p>

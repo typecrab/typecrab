@@ -5,7 +5,7 @@
         "description": "A Svelte 5 component library",
         "language": ["svelte", "typescript"],
         "link": "https://velne.vercel.app",
-        "source": "https://github.com/ivaansridev/velne"
+        "source": "https://github.com/typecrab/velne"
     },
     {
         "imagepath": "/assets/leaperstuff.png",
@@ -13,7 +13,7 @@
         "description": "Suite of tools.",
         "language": ["html", "css", "javascript"],
         "link": "https://leaperstuff.vercel.app",
-        "source": "https://github.com/ivaansridev/leaperstuff"
+        "source": "https://github.com/typecrab/leaperstuff"
     },
     {
         "imagepath": "/assets/aimstrike.png",
@@ -29,14 +29,14 @@
         "description": "Minimal infinite depth notes outliner",
         "language": ["svelte", "typescript"],
         "link": "https://stacknodes.vercel.app",
-        "source": "https://github.com/ivaansridev/stacknodes"
+        "source": "https://github.com/typecrab/stacknodes"
     },
     {
         "imagepath": "/assets/trandex.png",
         "name": "trandex",
         "description": "A fast floating wayland launcher",
         "language": "rust",
-        "source": "https://github.com/ivaansridev/trandex"
+        "source": "https://github.com/typecrab/trandex"
     },
     {
         "name": "Casklang",

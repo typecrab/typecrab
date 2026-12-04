@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "ivaansridev",
+      "name": "typecrab",
       "dependencies": {
         "simple-icons": "^16.36.0",
         "velne-lib": "^0.2.0",
