@@ -1,5 +1,14 @@
 [
     {
+        "imagepath": "/assets/kilokeep.png",
+        "name": "KiloKeep",
+        "description": "Keep a thousand small things.",
+        "language": ["svelte", "typescript"],
+        "link": "https://kilokeep.vercel.app",
+        "source": "https://github.com/typecrab/kilokeep",
+        "license": "GPL-3.0"
+    },
+    {
         "imagepath": "/assets/velne.png",
         "name": "Velne",
         "description": "A Svelte 5 component library",
